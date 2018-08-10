@@ -1,7 +1,6 @@
 - [App](https://github.com/danvitoriano/search-github/wiki/App)
 - [Button](https://github.com/danvitoriano/search-github/wiki/Button)
 - [Error](https://github.com/danvitoriano/search-github/wiki/Error)
-- [Globals](https://github.com/danvitoriano/search-github/wiki/Globals)
 - [Home](https://github.com/danvitoriano/search-github/wiki/HomeComponent)
 - [Input](https://github.com/danvitoriano/search-github/wiki/Input)
 - [Main](https://github.com/danvitoriano/search-github/wiki/Main)
