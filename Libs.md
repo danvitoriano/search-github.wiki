@@ -1,3 +1,5 @@
+Libs used in this project:
+
 - [React](https://github.com/facebook/react) - Reactive JS Framework
 - [React Router](https://github.com/ReactTraining/react-router) - Routing
 - [Glamor](https://github.com/threepointone/glamor) - CSS in JavaScript
