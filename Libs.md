@@ -1,5 +1,5 @@
-- [React](https://github.com/facebook/react)
-- [React Router](https://github.com/ReactTraining/react-router)
+- [React](https://github.com/facebook/react) - Reactive JS Framework
+- [React Router](https://github.com/ReactTraining/react-router) - Routing
 - [Glamor](https://github.com/threepointone/glamor) - CSS in JavaScript
 - [Cypress.io](http://cypress.io) - JavaScript End to End Testing Framework
 - [Mock GitHub API](https://github.com/danvitoriano/search-github) - Localhost mock API
