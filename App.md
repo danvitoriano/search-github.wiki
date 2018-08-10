@@ -1,1 +1,4 @@
-app component
+main app
+
+- global styles
+- app render
