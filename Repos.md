@@ -1,3 +1,5 @@
+### usage
+
 bring max 100 repositories from user, order by number of stars desc
 
 * vars
