@@ -3,6 +3,7 @@
 [**LIVE DEMO**](https://search-github-bslrzalqsm.now.sh)
 
 - [Libs](https://github.com/danvitoriano/search-github/wiki/Libs)
+- [GitHub API](https://github.com/danvitoriano/search-github/wiki/GitHub-API)
 
 
 
