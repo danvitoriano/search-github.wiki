@@ -1,7 +1,7 @@
 - [Index](https://github.com/danvitoriano/search-github/wiki/Index)
     - [Libs](https://github.com/danvitoriano/search-github/wiki/Libs)
     - [GitHub API](https://github.com/danvitoriano/search-github/wiki/GitHub-API)
-    - [Tests End to End com Cypress.io](https://github.com/danvitoriano/search-github/wiki/Tests)
+    - [Tests](https://github.com/danvitoriano/search-github/wiki/Tests)
     - [Components](https://github.com/danvitoriano/search-github/wiki/Components)
         - [App](https://github.com/danvitoriano/search-github/wiki/App)
         - [Button](https://github.com/danvitoriano/search-github/wiki/Button)
