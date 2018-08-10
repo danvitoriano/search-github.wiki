@@ -1,8 +1,12 @@
+### usage
+
+show user details
+
 * show user details
 * add search user cypress tests
 * add result user details cypress tests
 
-# component steps:
+### component steps:
 
 * vars
 * if env is production fetch from github api, otherwise, mock api
