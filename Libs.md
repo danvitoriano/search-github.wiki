@@ -1,1 +1,7 @@
-ss
+- [React](https://github.com/facebook/react)
+- [React Router](https://github.com/ReactTraining/react-router)
+- [Glamor](https://github.com/threepointone/glamor) - CSS in JavaScript
+- [Cypress.io](http://cypress.io) - JavaScript End to End Testig Framework
+- [Mock GitHub API](https://github.com/danvitoriano/search-github) - Localhost mock API
+- [Circle CI](http://circleci.com) - Continuous Integration
+- [Now](http://now.sh) - Publish and Deploy
