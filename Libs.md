@@ -7,3 +7,4 @@ Libs used in this project:
 - [Mock GitHub API](https://github.com/danvitoriano/search-github) - Localhost mock API
 - [Circle CI](http://circleci.com) - Continuous Integration
 - [Now](http://now.sh) - Publish and Deploy
+- [Heroku Buildpack](https://github.com/mars/create-react-app-buildpack) - Publish and Deploy
