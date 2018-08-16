@@ -10,6 +10,7 @@
     - [Mock GitHub API](https://github.com/danvitoriano/search-github)
     - [Circle CI](http://circleci.com)
     - [Now](http://now.sh)
+    - [Heroku Buildpack](https://github.com/mars/create-react-app-buildpack)
 - [GitHub API](https://github.com/danvitoriano/search-github/wiki/GitHub-API)
 - [Tests End to End com Cypress.io](https://github.com/danvitoriano/search-github/wiki/Tests)
 - [Components](https://github.com/danvitoriano/search-github/wiki/Components)
